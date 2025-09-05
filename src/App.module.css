@@ -1,0 +1,14 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+
+  text-align: center;
+}
+.contenedor {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #ffff,#dddddd);
+  min-width: 100vw;
+  overflow: hidden;
+;
+  
+}
